@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @tymzar, currently working at @Point72
+- 👋 Hi, I’m @tymzar, currently working at @Ideas Research Institute
 - 👀 I’m interested in photography, art, and enhancing everything around me.
-- 🌱 I’m working on GenAI, and NLP and not to throw opportunities :>>
-- 📫 How to reach me: TW: @tymzar, IG: @alwaysdreamt.
+- 🌱 I’m working on GenAI, and NLP and DocumentAI
+- 📫 How to reach me: TW: @tymzar
